@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plateforme Concours Université</title>
+    <link rel="stylesheet" href="plateforme.css">
+</head>
+<header class="header">
+
+    <div class="logo">LOGO</div>
+
+    <div class="menu-toggle">☰</div>
+    <nav>
+        <a href="plateforme.html">Accueil</a>
+        <a href="#">Cours</a>
+        <a href="#">À propos</a>
+        <a href="#">Contact</a>
+        <a href="connexion.html">Connexion</a>
+        <a href="inscription.html" class="btn-primary">S’inscrire</a>
+    </nav>
+</header>
+<section class="auth-hero">
+
+<div class="auth-overlay"></div>
+
+<div class="auth-card">
+
+    <h2>Bienvenue 👋</h2>
+
+    <p>Connectez-vous pour continuer votre préparation au concours</p>
+
+    <form class="utilisateur" action="#" method="post">
+
+        <input type="text" placeholder="Nom d’utilisateur" required>
+
+        <input type="password" placeholder="Mot de passe" required>
+
+        <button class="btn-primary">Se connecter</button>
+
+    </form>
+
+    <div class="auth-links">
+        <span>Pas encore de compte ?</span>
+        <a href="inscription.html">S’inscrire gratuitement</a>
+    </div>
+
+</div>
+
+</section>
+
+        <footer class="footer">
+            <a href="#" class="btn"> Conditions générales </a>
+            <a href="#" class="btn">Politique de confidentialité</a>
+            <div>
+                <p>© 2026 — Plateforme Concours Université</p>
+            </div>
+        </footer>
+
+
+    <script>
+
+    const menuToggle = document.querySelector(".menu-toggle");
+    const nav = document.querySelector(".header nav");
+
+    menuToggle.addEventListener("click", function(){
+
+    if(nav.style.display === "flex"){
+    nav.style.display = "none";
+    }else{
+    nav.style.display = "flex";
+    }
+
+    });
+    </script>
+    <script src="plateforme.js"></script>
+
